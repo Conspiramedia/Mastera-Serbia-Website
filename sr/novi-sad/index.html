@@ -9,8 +9,6 @@
        частых начертания; medium и semibold подтянутся обычным порядком.
        hero-bg сознательно НЕ предзагружается: блок .hero лежит ниже
        первого экрана, и приоритетная загрузка отняла бы полосу у шрифтов. -->
-  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
-  <link rel="preconnect" href="https://www.google-analytics.com" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat-regular.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat-bold.woff2" crossorigin>
 
@@ -52,16 +50,6 @@
   <link rel="apple-touch-icon" sizes="180x180" href="../../image/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7SLML317LT"></script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17979861714"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-7SLML317LT');
-    gtag('config', 'AW-17979861714');
-  </script>
 
   <!-- Jezik se učitava pre script.js -->
   <script>window.__FORCE_LANG__ = 'sr';</script>

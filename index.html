@@ -8,8 +8,6 @@
        частых начертания; medium и semibold подтянутся обычным порядком.
        hero-bg сознательно НЕ предзагружается: блок .hero лежит ниже
        первого экрана, и приоритетная загрузка отняла бы полосу у шрифтов. -->
-  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
-  <link rel="preconnect" href="https://www.google-analytics.com" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat-regular.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat-bold.woff2" crossorigin>
   <meta name="facebook-domain-verification" content="paqn1cfrcp9penysikx71x7w6w755f" />
@@ -80,14 +78,6 @@
   <meta name="apple-mobile-web-app-title" content="Pravi Majstor">
   <link rel="apple-touch-icon" href="image/web-app-manifest-192x192.png">
 
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7SLML317LT"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-7SLML317LT');
-  </script>
 
   <style>
     body { margin: 0; background: #1a1a1a; color: #fff; font-family: sans-serif;
